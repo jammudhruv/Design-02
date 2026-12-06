@@ -1,50 +1,7 @@
-const root = document.documentElement;
-const themeButtons = document.querySelectorAll('.theme-toggle');
-const themeWipe = document.querySelector('.theme-wipe');
 const menuToggle = document.querySelector('.menu-toggle');
 const primaryNav = document.querySelector('.primary-nav');
 const progressBar = document.querySelector('#scroll-progress');
 const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-function applyTheme(theme) {
-  const isDark = theme === 'dark';
-  root.dataset.theme = isDark ? 'dark' : 'light';
-  themeButtons.forEach((button) => {
-    button.setAttribute('aria-label', `Switch to ${isDark ? 'light' : 'dark'} mode`);
-    button.querySelector('.theme-label').textContent = `${isDark ? 'Light' : 'Dark'} mode`;
-    button.querySelector('.theme-icon').textContent = isDark ? '☼' : '◐';
-  });
-}
-
-let savedTheme = null;
-try {
-  savedTheme = localStorage.getItem('portfolio-theme');
-} catch (error) {
-  console.warn('Theme preference could not be read from storage.', error);
-}
-applyTheme(savedTheme === 'dark' ? 'dark' : 'light');
-
-themeButtons.forEach((button) => {
-  button.addEventListener('click', () => {
-    const nextTheme = root.dataset.theme === 'dark' ? 'light' : 'dark';
-    applyTheme(nextTheme);
-    try {
-      localStorage.setItem('portfolio-theme', nextTheme);
-    } catch (error) {
-      console.warn('Theme preference could not be saved.', error);
-    }
-
-    if (!prefersReducedMotion && themeWipe) {
-      themeWipe.style.backgroundColor = nextTheme === 'dark' ? '#201e1a' : '#fffaf2';
-      themeWipe.classList.remove('is-running');
-      void themeWipe.offsetWidth;
-      themeWipe.classList.add('is-running');
-      themeWipe.addEventListener('animationend', () => {
-        themeWipe.classList.remove('is-running');
-      }, { once: true });
-    }
-  });
-});
 
 if (menuToggle && primaryNav) {
   menuToggle.addEventListener('click', () => {
