@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fffaf2">
+  <meta name="description" content="Alex Morgan is an independent designer and developer creating thoughtful digital experiences.">
+  <title>Alex Morgan — Designer & Developer</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="scroll-progress" aria-hidden="true"><span id="scroll-progress"></span></div>
+  <div class="theme-wipe" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="wordmark" href="index.html" aria-label="Alex Morgan, home">AM<span>®</span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+      <span class="menu-toggle-label">Menu</span><span class="menu-icon" aria-hidden="true"><i></i><i></i></span>
+    </button>
+    <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="work.html">Work <span class="nav-count">04</span></a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <button class="theme-toggle" type="button" aria-label="Switch to dark mode"><span class="theme-icon" aria-hidden="true">◐</span><span class="theme-label">Dark mode</span></button>
+  </header>
+
+  <main>
+    <section class="hero page-width">
+      <div class="hero-copy">
+        <p class="eyebrow reveal">Independent creative · Available for select projects</p>
+        <h1 class="display reveal">Making the<br><span class="accent-word">internet</span> feel<br>more human<span class="period">.</span></h1>
+        <div class="hero-bottom reveal">
+          <p>I'm Alex, a designer and developer partnering with good people to turn big ideas into thoughtful digital experiences.</p>
+          <a class="round-link" href="work.html" aria-label="Explore selected work"><span>Explore<br>my work</span><span class="arrow">↘</span></a>
+        </div>
+      </div>
+      <div class="hero-art reveal" aria-label="Abstract yellow artwork with orange texture" role="img">
+        <span class="art-note note-top">GOOD IDEAS<br>GROW HERE</span>
+        <span class="art-note note-bottom">DESIGN<br>WITH FEELING</span>
+        <span class="art-number">01—04</span>
+        <div class="art-center"><span>MAKE<br>IT MATTER</span><span class="center-star">✳</span></div>
+      </div>
+      <a class="scroll-cue" href="#selected-work"><span class="scroll-cue-line"></span>Scroll to explore</a>
+    </section>
+
+    <section class="work-section section-pad" id="selected-work">
+      <div class="section-heading page-width">
+        <div><p class="eyebrow reveal">A few good things</p><h2 class="section-title reveal">Selected work<span class="period">.</span></h2></div>
+        <a class="text-link reveal" href="work.html">All projects <span>↗</span></a>
+      </div>
+      <div class="project-grid page-width">
+        <a class="project-card project-large reveal" href="work.html#good-days">
+          <div class="project-visual visual-gooddays"><span class="visual-stamp">GOOD<br>DAYS<br>CLUB</span><span class="visual-sun"></span><span class="visual-caption">A little more outside.</span></div>
+          <div class="project-meta"><div><h3>Good Days Club</h3><p>Brand identity · E-commerce</p></div><span class="project-arrow">↗</span></div>
+        </a>
+        <a class="project-card reveal" href="work.html#common-ground">
+          <div class="project-visual visual-common"><span class="common-orb"></span><span class="visual-big-type">COMMON<br>GROUND</span><span class="common-label">GROWING TOGETHER SINCE 2019</span></div>
+          <div class="project-meta"><div><h3>Common Ground</h3><p>Strategy · Digital experience</p></div><span class="project-arrow">↗</span></div>
+        </a>
+        <a class="project-card reveal" href="work.html#soft-serve">
+          <div class="project-visual visual-soft"><span class="soft-circle">soft<br>serve</span><span class="soft-spark">✳</span><span class="soft-flavor">A BETTER KIND<br>OF BREAK</span></div>
+          <div class="project-meta"><div><h3>Soft Serve Studio</h3><p>Art direction · Web design</p></div><span class="project-arrow">↗</span></div>
+        </a>
+      </div>
+    </section>
+
+    <section class="manifesto section-pad">
+      <div class="page-width manifesto-inner">
+        <p class="eyebrow reveal">A small point of view</p>
+        <h2 class="manifesto-line reveal">Good design isn't just how it <span class="outline-word">looks</span>.<br>It's how it <span class="highlight-word">makes you feel.</span></h2>
+        <a class="text-link reveal" href="about.html">A little more about me <span>↗</span></a>
+      </div>
+      <span class="manifesto-spark spark-one" aria-hidden="true">✳</span><span class="manifesto-spark spark-two" aria-hidden="true">✳</span>
+    </section>
+
+    <section class="contact-strip page-width">
+      <div class="contact-strip-copy reveal"><p class="eyebrow">Have a good one in mind?</p><h2>Let's make<br>something <em>matter.</em></h2></div>
+      <a class="round-link round-link-dark reveal" href="contact.html"><span>Start a<br>conversation</span><span class="arrow">↗</span></a>
+    </section>
+  </main>
+
+  <footer class="site-footer page-width">
+    <a class="wordmark footer-mark" href="index.html">AM<span>®</span></a>
+    <p>Independent by nature. Thoughtful by design.</p>
+    <div class="footer-right"><span>© <span data-year></span> Alex Morgan</span><a href="mailto:hello@alexmorgan.design">Email me ↗</a></div>
+  </footer>
+</body>
+</html>
