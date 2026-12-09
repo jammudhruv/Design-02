@@ -12,7 +12,7 @@
 <body>
   <div class="scroll-progress" aria-hidden="true"><span id="scroll-progress"></span></div>
   <header class="site-header">
-    <a class="wordmark" href="index.html" aria-label="Alex Morgan, home">AM<span>®</span></a>
+    <a class="wordmark" href="index.html" aria-label="Alex Morgan, home"><img class="profile-avatar" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&amp;fit=crop&amp;w=96&amp;h=96&amp;q=80" alt="Alex Morgan"><span class="wordmark-initials">AM<span>®</span></span></a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
       <span class="menu-toggle-label">Menu</span><span class="menu-icon" aria-hidden="true"><i></i><i></i></span>
     </button>
@@ -20,6 +20,9 @@
       <a href="index.html" aria-current="page">Home</a>
       <a href="work.html">Work <span class="nav-count">04</span></a>
       <a href="about.html">About</a>
+      <a href="education.html">Education</a>
+      <a href="achievements.html">Achievements</a>
+      <a href="certifications.html">Certifications</a>
       <a href="contact.html">Contact</a>
     </nav>
   </header>
@@ -27,18 +30,22 @@
   <main>
     <section class="hero page-width">
       <div class="hero-copy">
-        <p class="eyebrow reveal">Independent creative · Available for select projects</p>
+        <p class="eyebrow reveal">Home · Independent creative · Available for select projects</p>
         <h1 class="display reveal">Making the<br><span class="accent-word">internet</span> feel<br>more human<span class="period">.</span></h1>
         <div class="hero-bottom reveal">
-          <p>I'm Alex, a designer and developer partnering with good people to turn big ideas into thoughtful digital experiences.</p>
+          <p>I'm Alex, an independent designer and developer helping small teams shape thoughtful brand identities, digital experiences, and campaigns.</p>
           <a class="round-link" href="work.html" aria-label="Explore selected work"><span>Explore<br>my work</span><span class="arrow">↘</span></a>
         </div>
       </div>
-      <div class="hero-art reveal" aria-label="Abstract yellow artwork with orange texture" role="img">
+      <div class="hero-art reveal">
         <span class="art-note note-top">GOOD IDEAS<br>GROW HERE</span>
         <span class="art-note note-bottom">DESIGN<br>WITH FEELING</span>
         <span class="art-number">01—04</span>
-        <div class="art-center"><span>MAKE<br>IT MATTER</span><span class="center-star">✳</span></div>
+        <div class="hero-portrait-card">
+          <img class="hero-portrait" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&amp;fit=crop&amp;w=640&amp;h=800&amp;q=85" alt="Alex Morgan">
+          <span class="hero-portrait-name">Alex Morgan</span>
+        </div>
+        <span class="portrait-seal" aria-hidden="true">✳</span>
       </div>
       <a class="scroll-cue" href="#selected-work"><span class="scroll-cue-line"></span>Scroll to explore</a>
     </section>
@@ -51,15 +58,19 @@
       <div class="project-grid page-width">
         <a class="project-card project-large reveal" href="work.html#good-days">
           <div class="project-visual visual-gooddays"><span class="visual-stamp">GOOD<br>DAYS<br>CLUB</span><span class="visual-sun"></span><span class="visual-caption">A little more outside.</span></div>
-          <div class="project-meta"><div><h3>Good Days Club</h3><p>Brand identity · E-commerce</p></div><span class="project-arrow">↗</span></div>
+          <div class="project-meta"><div><h3>Good Days Club</h3><p>Outdoor brand · Identity & e-commerce</p></div><span class="project-arrow">↗</span></div>
         </a>
         <a class="project-card reveal" href="work.html#common-ground">
           <div class="project-visual visual-common"><span class="common-orb"></span><span class="visual-big-type">COMMON<br>GROUND</span><span class="common-label">GROWING TOGETHER SINCE 2019</span></div>
-          <div class="project-meta"><div><h3>Common Ground</h3><p>Strategy · Digital experience</p></div><span class="project-arrow">↗</span></div>
+          <div class="project-meta"><div><h3>Common Ground</h3><p>Neighborhood growers · Digital experience</p></div><span class="project-arrow">↗</span></div>
         </a>
         <a class="project-card reveal" href="work.html#soft-serve">
           <div class="project-visual visual-soft"><span class="soft-circle">soft<br>serve</span><span class="soft-spark">✳</span><span class="soft-flavor">A BETTER KIND<br>OF BREAK</span></div>
-          <div class="project-meta"><div><h3>Soft Serve Studio</h3><p>Art direction · Web design</p></div><span class="project-arrow">↗</span></div>
+          <div class="project-meta"><div><h3>Soft Serve Studio</h3><p>Creative studio · Identity & web</p></div><span class="project-arrow">↗</span></div>
+        </a>
+        <a class="project-card reveal" href="work.html#slow-morning">
+          <div class="project-visual visual-morning"><span class="morning-sun"></span><span class="morning-type">SLOW<br>MORNING</span><span class="morning-caption">MAKE ROOM FOR YOU</span></div>
+          <div class="project-meta"><div><h3>Slow Morning</h3><p>Coffee ritual · Campaign</p></div><span class="project-arrow">↗</span></div>
         </a>
       </div>
     </section>
@@ -83,6 +94,7 @@
     <a class="wordmark footer-mark" href="index.html">AM<span>®</span></a>
     <p>Independent by nature. Thoughtful by design.</p>
     <div class="footer-right"><span>© <span data-year></span> Alex Morgan</span><a href="mailto:hello@alexmorgan.design">Email me ↗</a></div>
+    <p class="footer-credit">Designed by <a href="https://dypcoeiincubationcentre.com/index.html" target="_blank" rel="noopener noreferrer">DYPCOEI Incubation Center ↗</a></p>
   </footer>
 </body>
 </html>
